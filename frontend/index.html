@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional CV yaratish platformasi - O'zbekiston uchun eng yaxshi rezyume generatori">
+    <title>CV Generator Pro - Professional Rezyume Yarating</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="10" fill="url(#logo-gradient)" />
+                        <path d="M12 14H28M12 20H24M12 26H20" stroke="white" stroke-width="2.5"
+                            stroke-linecap="round" />
+                        <circle cx="28" cy="26" r="4" fill="white" />
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                                <stop stop-color="#6366F1" />
+                                <stop offset="1" stop-color="#8B5CF6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">CV Generator <span class="pro-badge">PRO</span></span>
+            </div>
+            <nav class="nav">
+                <a href="#features" class="nav-link">Imkoniyatlar</a>
+                <a href="#how-it-works" class="nav-link">Qanday ishlaydi</a>
+                <a href="#templates" class="nav-link">Shablonlar</a>
+            </nav>
+            <button class="btn btn-primary header-cta" onclick="scrollToForm()">
+                CV Yaratish
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    2026 yilning eng yaxshi CV generatori
+                </div>
+                <h1 class="hero-title">
+                    Professional <span class="gradient-text">CV</span> yarating
+                    <br>bir necha daqiqada
+                </h1>
+                <p class="hero-subtitle">
+                    Ma'lumotlaringizni kiriting va professional dizayndagi CV ni PDF formatida yuklab oling.
+                    Ishga joylashish imkoniyatingizni oshiring!
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg" onclick="scrollToForm()">
+                        Bepul CV Yaratish
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <button class="btn btn-secondary btn-lg" onclick="showPreview()">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M2 12C2 12 5 5 12 5C19 5 22 12 22 12C22 12 19 19 12 19C5 19 2 12 2 12Z"
+                                stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        Namunani Ko'rish
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">10,000+</span>
+                        <span class="stat-label">Yaratilgan CV</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">98%</span>
+                        <span class="stat-label">Mamnun foydalanuvchilar</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">Bepul</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="cv-preview-card">
+                    <div class="cv-preview-header">
+                        <div class="cv-avatar"></div>
+                        <div class="cv-name-placeholder"></div>
+                        <div class="cv-title-placeholder"></div>
+                    </div>
+                    <div class="cv-preview-body">
+                        <div class="cv-section-placeholder"></div>
+                        <div class="cv-line-placeholder"></div>
+                        <div class="cv-line-placeholder short"></div>
+                        <div class="cv-section-placeholder mt"></div>
+                        <div class="cv-line-placeholder"></div>
+                        <div class="cv-line-placeholder"></div>
+                        <div class="cv-line-placeholder short"></div>
+                    </div>
+                    <div class="cv-floating-elements">
+                        <div class="floating-badge badge-1">PDF</div>
+                        <div class="floating-badge badge-2">✓ ATS</div>
+                        <div class="floating-badge badge-3">Pro</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Form Section -->
+    <section class="form-section" id="cv-form">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">CV Ma'lumotlarini Kiriting</h2>
+                <p class="section-subtitle">Barcha maydonlarni to'ldiring va professional CV yarating</p>
+            </div>
+
+            <div class="form-container">
+                <!-- Progress Steps -->
+                <div class="form-progress">
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <span class="step-label">Shablon</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="2">
+                        <div class="step-number">2</div>
+                        <span class="step-label">Shaxsiy</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="3">
+                        <div class="step-number">3</div>
+                        <span class="step-label">Ta'lim</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="4">
+                        <div class="step-number">4</div>
+                        <span class="step-label">Tajriba</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="5">
+                        <div class="step-number">5</div>
+                        <span class="step-label">Ko'nikmalar</span>
+                    </div>
+                </div>
+
+                <form id="cvForm" class="cv-form">
+                    <!-- Step 1: Template Selection -->
+                    <div class="form-step active" data-step="1">
+                        <div class="step-header">
+                            <div class="step-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <rect x="4" y="4" width="10" height="10" rx="2" stroke="currentColor"
+                                        stroke-width="2" />
+                                    <rect x="18" y="4" width="10" height="10" rx="2" stroke="currentColor"
+                                        stroke-width="2" />
+                                    <rect x="4" y="18" width="10" height="10" rx="2" stroke="currentColor"
+                                        stroke-width="2" />
+                                    <rect x="18" y="18" width="10" height="10" rx="2" stroke="currentColor"
+                                        stroke-width="2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="step-title">Shablon Tanlang</h3>
+                                <p class="step-description">O'zingizga yoqqan CV dizaynini tanlang</p>
+                            </div>
+                        </div>
+
+                        <div class="templates-grid">
+                            <div class="template-card selected" data-template="1" onclick="selectTemplate(1)">
+                                <div class="template-preview">
+                                    <img src="assets/template1.png" alt="Template 1"
+                                        onerror="this.style.display='none'; this.parentElement.classList.add('no-image')" />
+                                    <div class="template-overlay">
+                                        <span class="template-check">✓</span>
+                                    </div>
+                                </div>
+                                <div class="template-info">
+                                    <h4>Zamonaviy</h4>
+                                    <p>Ko'k-binafsha gradient sidebar</p>
+                                </div>
+                                <div class="template-badge">Mashhur</div>
+                            </div>
+
+                            <div class="template-card" data-template="2" onclick="selectTemplate(2)">
+                                <div class="template-preview template-preview-2">
+                                    <div class="template-overlay">
+                                        <span class="template-check">✓</span>
+                                    </div>
+                                </div>
+                                <div class="template-info">
+                                    <h4>Klassik</h4>
+                                    <p>An'anaviy professional dizayn</p>
+                                </div>
+                            </div>
+
+                            <div class="template-card" data-template="3" onclick="selectTemplate(3)">
+                                <div class="template-preview template-preview-3">
+                                    <div class="template-overlay">
+                                        <span class="template-check">✓</span>
+                                    </div>
+                                </div>
+                                <div class="template-info">
+                                    <h4>Minimal</h4>
+                                    <p>Toza va oddiy ko'rinish</p>
+                                </div>
+                            </div>
+
+                            <div class="template-card" data-template="4" onclick="selectTemplate(4)">
+                                <div class="template-preview template-preview-4">
+                                    <div class="template-overlay">
+                                        <span class="template-check">✓</span>
+                                    </div>
+                                </div>
+                                <div class="template-info">
+                                    <h4>Kreativ</h4>
+                                    <p>Infoigrafik elementlar</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <div></div>
+                            <button type="button" class="btn btn-primary" onclick="nextStep()">
+                                Keyingisi
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Personal Info -->
+                    <div class="form-step" data-step="2">
+                        <div class="step-header">
+                            <div class="step-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <circle cx="16" cy="10" r="6" stroke="currentColor" stroke-width="2" />
+                                    <path d="M6 28C6 22.4772 10.4772 18 16 18C21.5228 18 26 22.4772 26 28"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="step-title">Shaxsiy Ma'lumotlar</h3>
+                                <p class="step-description">Asosiy ma'lumotlaringizni kiriting</p>
+                            </div>
+                        </div>
+
+                        <!-- Photo Upload Section -->
+                        <div class="photo-upload-section">
+                            <div class="photo-upload-container" onclick="document.getElementById('photoInput').click()">
+                                <div class="photo-preview" id="photoPreview">
+                                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                        <circle cx="24" cy="18" r="8" stroke="currentColor" stroke-width="2" />
+                                        <path d="M8 42C8 32.0589 16.0589 24 26 24C35.9411 24 44 32.0589 44 42"
+                                            stroke="currentColor" stroke-width="2" />
+                                    </svg>
+                                    <span>Rasm yuklang</span>
+                                </div>
+                                <input type="file" id="photoInput" accept="image/*" onchange="handlePhotoUpload(event)"
+                                    style="display: none;">
+                            </div>
+                            <div class="photo-upload-info">
+                                <p><strong>Rasmingizni yuklang</strong></p>
+                                <p class="photo-hint">JPG, PNG formatlar. Tavsiya: 400x400px</p>
+                                <button type="button" class="btn btn-secondary btn-sm"
+                                    onclick="document.getElementById('photoInput').click()">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M8 3V13M3 8H13" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                    Rasm tanlash
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="fullName">To'liq Ism</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Abdulloh Karimov"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="jobTitle">Lavozim / Kasb</label>
+                                <input type="text" id="jobTitle" name="jobTitle" placeholder="Full Stack Developer"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="abdulloh@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefon</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+998 90 123 45 67" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Manzil</label>
+                                <input type="text" id="location" name="location" placeholder="Toshkent, O'zbekiston">
+                            </div>
+                            <div class="form-group">
+                                <label for="linkedin">LinkedIn (ixtiyoriy)</label>
+                                <input type="url" id="linkedin" name="linkedin" placeholder="linkedin.com/in/username">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="summary">Qisqacha O'zingiz Haqingizda</label>
+                                <textarea id="summary" name="summary" rows="4"
+                                    placeholder="Professional tajribangiz va maqsadlaringiz haqida qisqacha yozing..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="prevStep()">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M16 10H4M4 10L9 5M4 10L9 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                Orqaga
+                            </button>
+                            <button type="button" class="btn btn-primary" onclick="nextStep()">
+                                Keyingisi
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Education -->
+                    <div class="form-step" data-step="3">
+                        <div class="step-header">
+                            <div class="step-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <path d="M16 4L2 12L16 20L30 12L16 4Z" stroke="currentColor" stroke-width="2"
+                                        stroke-linejoin="round" />
+                                    <path d="M6 15V24L16 29L26 24V15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="step-title">Ta'lim</h3>
+                                <p class="step-description">Ta'lim olgan joylaringiz haqida ma'lumot</p>
+                            </div>
+                        </div>
+
+                        <div id="educationContainer">
+                            <div class="education-item">
+                                <div class="item-header">
+                                    <span class="item-number">1</span>
+                                    <button type="button" class="btn-remove" onclick="removeEducation(this)"
+                                        style="display: none;">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                            <path d="M6 6L14 14M14 6L6 14" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label>O'quv Yurt Nomi</label>
+                                        <input type="text" name="eduSchool[]"
+                                            placeholder="Toshkent Axborot Texnologiyalari Universiteti">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Daraja / Yo'nalish</label>
+                                        <input type="text" name="eduDegree[]" placeholder="Bakalavr, Kompyuter Fanlari">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Boshlanish Sanasi</label>
+                                        <input type="month" name="eduStart[]">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Tugash Sanasi</label>
+                                        <input type="month" name="eduEnd[]">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn-add" onclick="addEducation()">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                            Yana qo'shish
+                        </button>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="prevStep()">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M16 10H4M4 10L9 5M4 10L9 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                Orqaga
+                            </button>
+                            <button type="button" class="btn btn-primary" onclick="nextStep()">
+                                Keyingisi
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Experience -->
+                    <div class="form-step" data-step="4">
+                        <div class="step-header">
+                            <div class="step-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <rect x="4" y="8" width="24" height="18" rx="2" stroke="currentColor"
+                                        stroke-width="2" />
+                                    <path d="M12 8V6C12 4.89543 12.8954 4 14 4H18C19.1046 4 20 4.89543 20 6V8"
+                                        stroke="currentColor" stroke-width="2" />
+                                    <path d="M4 16H28" stroke="currentColor" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="step-title">Ish Tajribasi</h3>
+                                <p class="step-description">Oldingi ish joylaringiz haqida</p>
+                            </div>
+                        </div>
+
+                        <div id="experienceContainer">
+                            <div class="experience-item">
+                                <div class="item-header">
+                                    <span class="item-number">1</span>
+                                    <button type="button" class="btn-remove" onclick="removeExperience(this)"
+                                        style="display: none;">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                            <path d="M6 6L14 14M14 6L6 14" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label>Kompaniya Nomi</label>
+                                        <input type="text" name="expCompany[]" placeholder="Tech Solutions LLC">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Lavozim</label>
+                                        <input type="text" name="expPosition[]" placeholder="Senior Developer">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Boshlanish Sanasi</label>
+                                        <input type="month" name="expStart[]">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Tugash Sanasi</label>
+                                        <input type="month" name="expEnd[]">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" name="expCurrent[]"
+                                                onchange="toggleCurrentJob(this)">
+                                            <span>Hozir shu yerda ishlayapman</span>
+                                        </label>
+                                    </div>
+                                    <div class="form-group full-width">
+                                        <label>Vazifalar va Yutuqlar</label>
+                                        <textarea name="expDescription[]" rows="4"
+                                            placeholder="Asosiy vazifalaringiz va erishgan natijalaringizni yozing..."></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn-add" onclick="addExperience()">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                            Yana qo'shish
+                        </button>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="prevStep()">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M16 10H4M4 10L9 5M4 10L9 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                Orqaga
+                            </button>
+                            <button type="button" class="btn btn-primary" onclick="nextStep()">
+                                Keyingisi
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Skills -->
+                    <div class="form-step" data-step="5">
+                        <div class="step-header">
+                            <div class="step-icon">
+                                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                    <path
+                                        d="M16 4L19.09 10.26L26 11.27L21 16.14L22.18 23.02L16 19.77L9.82 23.02L11 16.14L6 11.27L12.91 10.26L16 4Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="step-title">Ko'nikmalar</h3>
+                                <p class="step-description">Texnik va boshqa ko'nikmalaringiz</p>
+                            </div>
+                        </div>
+
+                        <div class="skills-section">
+                            <div class="form-group full-width">
+                                <label>Texnik Ko'nikmalar</label>
+                                <div class="skills-input-container">
+                                    <input type="text" id="skillInput" placeholder="Ko'nikma yozing va Enter bosing"
+                                        onkeypress="handleSkillInput(event)">
+                                    <button type="button" class="btn btn-add-skill" onclick="addSkill()">
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                            <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div id="skillsContainer" class="skills-tags"></div>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label>Tillar</label>
+                                <div id="languagesContainer">
+                                    <div class="language-item">
+                                        <input type="text" name="language[]" placeholder="O'zbek tili">
+                                        <select name="languageLevel[]">
+                                            <option value="">Daraja tanlang</option>
+                                            <option value="native">Ona tili</option>
+                                            <option value="fluent">Ravon</option>
+                                            <option value="intermediate">O'rta</option>
+                                            <option value="basic">Boshlang'ich</option>
+                                        </select>
+                                        <button type="button" class="btn-remove-lang" onclick="removeLanguage(this)">
+                                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                                <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-add-small" onclick="addLanguage()">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M8 3V13M3 8H13" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                    Til qo'shish
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="prevStep()">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M16 10H4M4 10L9 5M4 10L9 15" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                Orqaga
+                            </button>
+                            <button type="submit" class="btn btn-primary btn-generate">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <path d="M10 3V17M10 17L5 12M10 17L15 12" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                CV Yaratish va Yuklab Olish
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nima Uchun Bizni Tanlashadi?</h2>
+                <p class="section-subtitle">CV Generator Pro ning ajoyib imkoniyatlari</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path
+                                d="M16 4V8M16 24V28M4 16H8M24 16H28M7.5 7.5L10.3 10.3M21.7 21.7L24.5 24.5M7.5 24.5L10.3 21.7M21.7 10.3L24.5 7.5"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Tez va Oson</h3>
+                    <p class="feature-description">Bir necha daqiqada professional CV yarating. Murakkab dasturlar kerak
+                        emas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="6" y="4" width="20" height="24" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M10 10H22M10 14H22M10 18H18" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Professional Dizayn</h3>
+                    <p class="feature-description">Zamonaviy va professional ko'rinishdagi CV shablonlar.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M6 26L6 6L20 6L26 12V26C26 27.1046 25.1046 28 24 28H8C6.89543 28 6 27.1046 6 26Z"
+                                stroke="currentColor" stroke-width="2" />
+                            <path d="M20 6V12H26" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 18L14 20L20 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">PDF Eksport</h3>
+                    <p class="feature-description">CVni PDF formatida yuklab oling va istalgan joyga yuboring.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" />
+                            <path d="M16 8V16L22 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">100% Bepul</h3>
+                    <p class="feature-description">Hech qanday to'lov yoki yashirin narxlar yo'q. Butunlay bepul!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="40" height="40" rx="10" fill="url(#logo-gradient-footer)" />
+                                <path d="M12 14H28M12 20H24M12 26H20" stroke="white" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <circle cx="28" cy="26" r="4" fill="white" />
+                                <defs>
+                                    <linearGradient id="logo-gradient-footer" x1="0" y1="0" x2="40" y2="40">
+                                        <stop stop-color="#6366F1" />
+                                        <stop offset="1" stop-color="#8B5CF6" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <span class="logo-text">CV Generator <span class="pro-badge">PRO</span></span>
+                    </div>
+                    <p class="footer-description">Professional CV yaratish uchun eng yaxshi platforma</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Havolalar</h4>
+                    <a href="#features">Imkoniyatlar</a>
+                    <a href="#cv-form">CV Yaratish</a>
+                    <a href="#templates">Shablonlar</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Aloqa</h4>
+                    <a href="mailto:info@rrgsoft.uz">info@rrgsoft.uz</a>
+                    <a href="tel:+998945851494">+998 94 585 14 94</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CV Generator Pro. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>CV yaratilmoqda...</p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

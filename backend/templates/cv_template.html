@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <title>{{ fullName }} - CV</title>
+    <style>
+        /* ========================================
+           CV Template Styles - Professional Design
+        ======================================== */
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-size: 10pt;
+            line-height: 1.5;
+            color: #2D3748;
+            background: #FFFFFF;
+        }
+
+        .cv-container {
+            display: flex;
+            min-height: 297mm;
+            width: 210mm;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 70mm;
+            background: linear-gradient(180deg, #4F46E5 0%, #6366F1 50%, #818CF8 100%);
+            color: white;
+            padding: 20mm 8mm;
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-bottom: 8mm;
+            padding-bottom: 8mm;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .avatar {
+            width: 35mm;
+            height: 35mm;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            margin: 0 auto 5mm;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24pt;
+            font-weight: bold;
+            color: white;
+            border: 3px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .name {
+            font-size: 14pt;
+            font-weight: 700;
+            margin-bottom: 2mm;
+            letter-spacing: 0.5pt;
+        }
+
+        .job-title {
+            font-size: 9pt;
+            opacity: 0.9;
+            font-weight: 400;
+        }
+
+        .sidebar-section {
+            margin-bottom: 7mm;
+        }
+
+        .sidebar-title {
+            font-size: 9pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1pt;
+            margin-bottom: 4mm;
+            padding-bottom: 2mm;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 3mm;
+            font-size: 8.5pt;
+        }
+
+        .contact-icon {
+            width: 5mm;
+            margin-right: 3mm;
+            opacity: 0.8;
+            flex-shrink: 0;
+        }
+
+        .contact-text {
+            word-break: break-word;
+        }
+
+        /* Skills */
+        .skill-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 2mm 3mm;
+            border-radius: 3mm;
+            font-size: 8pt;
+            margin: 0 1.5mm 2mm 0;
+        }
+
+        /* Languages */
+        .language-item {
+            margin-bottom: 3mm;
+        }
+
+        .language-name {
+            font-size: 9pt;
+            font-weight: 600;
+            margin-bottom: 1mm;
+        }
+
+        .language-level {
+            font-size: 8pt;
+            opacity: 0.8;
+        }
+
+        .level-bar {
+            height: 3mm;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 2mm;
+            margin-top: 1mm;
+            overflow: hidden;
+        }
+
+        .level-fill {
+            height: 100%;
+            background: white;
+            border-radius: 2mm;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            padding: 15mm 12mm;
+            background: #FFFFFF;
+        }
+
+        .main-section {
+            margin-bottom: 8mm;
+        }
+
+        .section-title {
+            font-size: 12pt;
+            font-weight: 700;
+            color: #4F46E5;
+            margin-bottom: 4mm;
+            padding-bottom: 2mm;
+            border-bottom: 2px solid #E5E7EB;
+            text-transform: uppercase;
+            letter-spacing: 0.5pt;
+        }
+
+        /* Summary */
+        .summary-text {
+            font-size: 9.5pt;
+            line-height: 1.7;
+            color: #4A5568;
+            text-align: justify;
+        }
+
+        /* Experience & Education Items */
+        .item {
+            margin-bottom: 6mm;
+            padding-bottom: 5mm;
+            border-bottom: 1px solid #F3F4F6;
+        }
+
+        .item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 2mm;
+        }
+
+        .item-title {
+            font-size: 10.5pt;
+            font-weight: 700;
+            color: #1A202C;
+        }
+
+        .item-subtitle {
+            font-size: 9pt;
+            color: #4F46E5;
+            font-weight: 600;
+        }
+
+        .item-date {
+            font-size: 8pt;
+            color: #718096;
+            background: #F7FAFC;
+            padding: 1.5mm 3mm;
+            border-radius: 2mm;
+            white-space: nowrap;
+        }
+
+        .item-description {
+            font-size: 9pt;
+            color: #4A5568;
+            line-height: 1.6;
+            margin-top: 2mm;
+        }
+
+        /* Footer */
+        .cv-footer {
+            position: absolute;
+            bottom: 5mm;
+            left: 78mm;
+            right: 10mm;
+            font-size: 7pt;
+            color: #A0AEC0;
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cv-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <!-- Profile -->
+            <div class="profile-section">
+                <div class="avatar">
+                    {{ fullName[0] }}{{ fullName.split(' ')[-1][0] if ' ' in fullName else '' }}
+                </div>
+                <div class="name">{{ fullName }}</div>
+                <div class="job-title">{{ jobTitle }}</div>
+            </div>
+
+            <!-- Contact -->
+            <div class="sidebar-section">
+                <div class="sidebar-title">Aloqa</div>
+
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <span class="contact-text">{{ phone }}</span>
+                </div>
+
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                    <span class="contact-text">{{ email }}</span>
+                </div>
+
+                {% if location %}
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span class="contact-text">{{ location }}</span>
+                </div>
+                {% endif %}
+
+                {% if linkedin %}
+                <div class="contact-item">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                        <rect x="2" y="9" width="4" height="12" />
+                        <circle cx="4" cy="4" r="2" />
+                    </svg>
+                    <span class="contact-text">{{ linkedin }}</span>
+                </div>
+                {% endif %}
+            </div>
+
+            <!-- Skills -->
+            {% if skills %}
+            <div class="sidebar-section">
+                <div class="sidebar-title">Ko'nikmalar</div>
+                <div class="skills-container">
+                    {% for skill in skills %}
+                    <span class="skill-tag">{{ skill }}</span>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Languages -->
+            {% if languages %}
+            <div class="sidebar-section">
+                <div class="sidebar-title">Tillar</div>
+                {% for lang in languages %}
+                <div class="language-item">
+                    <div class="language-name">{{ lang.name }}</div>
+                    <div class="language-level">{{ lang.level }}</div>
+                    <div class="level-bar">
+                        <div class="level-fill"
+                            style="width: {% if lang.level == 'Ona tili' %}100{% elif lang.level == 'Ravon' %}85{% elif lang.level == \"
+                            O'rta\" %}60{% else %}40{% endif %}%;"></div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Summary -->
+            {% if summary %}
+            <div class="main-section">
+                <div class="section-title">Qisqacha Ma'lumot</div>
+                <p class="summary-text">{{ summary }}</p>
+            </div>
+            {% endif %}
+
+            <!-- Experience -->
+            {% if experience %}
+            <div class="main-section">
+                <div class="section-title">Ish Tajribasi</div>
+                {% for exp in experience %}
+                <div class="item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">{{ exp.position }}</div>
+                            <div class="item-subtitle">{{ exp.company }}</div>
+                        </div>
+                        <div class="item-date">{{ exp.startDate }} - {{ exp.endDate }}</div>
+                    </div>
+                    {% if exp.description %}
+                    <p class="item-description">{{ exp.description }}</p>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+
+            <!-- Education -->
+            {% if education %}
+            <div class="main-section">
+                <div class="section-title">Ta'lim</div>
+                {% for edu in education %}
+                <div class="item">
+                    <div class="item-header">
+                        <div>
+                            <div class="item-title">{{ edu.degree }}</div>
+                            <div class="item-subtitle">{{ edu.school }}</div>
+                        </div>
+                        <div class="item-date">{{ edu.startDate }} - {{ edu.endDate }}</div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="cv-footer">
+        CV Generator Pro orqali yaratildi | {{ generated_at }}
+    </div>
+</body>
+
+</html>
